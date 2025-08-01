@@ -16,7 +16,7 @@ You will find the GPML documentation here: [GETTINGSTARTED.md](GETTINGSTARTED.md
 
 ## Installation
 
-To install the python package :
+To install the python packages:
 <pre>
 pip install -r requirement.txt
 </pre>
